@@ -5,7 +5,7 @@
     "price": "NT$1,540",
     "note": "",
     "valid": true,
-    "checked_at": "2026-12-04 02:21:47"
+    "checked_at": "2026-12-04 17:46:12"
   },
   "ccr_story": {
     "stock": "无库存",
@@ -13,7 +13,7 @@
     "price": "NT$1,840",
     "note": "",
     "valid": true,
-    "checked_at": "2026-12-04 02:21:49"
+    "checked_at": "2026-12-04 17:46:13"
   },
   "ccr_amit2": {
     "stock": "无库存",
@@ -21,7 +21,7 @@
     "price": "NT$1,480",
     "note": "",
     "valid": true,
-    "checked_at": "2026-12-04 02:21:51"
+    "checked_at": "2026-12-04 17:46:16"
   },
   "fangoods_paranoid": {
     "stock": "库存 0",
@@ -29,15 +29,15 @@
     "price": "NT$1540",
     "note": "",
     "valid": true,
-    "checked_at": "2026-12-04 02:21:53"
+    "checked_at": "2026-12-04 17:46:17"
   },
   "fangoods_story": {
-    "stock": "库存 0",
-    "available": false,
+    "stock": "库存 7",
+    "available": true,
     "price": "NT$1840",
     "note": "",
     "valid": true,
-    "checked_at": "2026-12-04 02:21:54"
+    "checked_at": "2026-12-04 17:46:18"
   },
   "fangoods_amit2": {
     "stock": "库存 0",
@@ -45,7 +45,7 @@
     "price": "NT$1480",
     "note": "",
     "valid": true,
-    "checked_at": "2026-12-04 02:21:55"
+    "checked_at": "2026-12-04 17:46:23"
   },
   "5music_paranoid": {
     "stock": "目前无现货",
@@ -53,7 +53,7 @@
     "price": "",
     "note": "",
     "valid": true,
-    "checked_at": "2026-12-04 02:21:57"
+    "checked_at": "2026-12-04 17:46:25"
   },
   "5music_story": {
     "stock": "目前无现货",
@@ -61,7 +61,7 @@
     "price": "",
     "note": "",
     "valid": true,
-    "checked_at": "2026-12-04 02:21:59"
+    "checked_at": "2026-12-04 17:46:27"
   },
   "5music_amit2": {
     "stock": "目前无现货",
@@ -69,7 +69,7 @@
     "price": "",
     "note": "",
     "valid": true,
-    "checked_at": "2026-12-04 02:22:00"
+    "checked_at": "2026-12-04 17:46:28"
   },
   "rockmall_paranoid": {
     "stock": "售完",
@@ -77,7 +77,7 @@
     "price": "",
     "note": "",
     "valid": true,
-    "checked_at": "2026-12-04 02:22:01"
+    "checked_at": "2026-12-04 17:46:29"
   },
   "rockmall_story": {
     "stock": "售完",
@@ -85,7 +85,7 @@
     "price": "",
     "note": "",
     "valid": true,
-    "checked_at": "2026-12-04 02:22:02"
+    "checked_at": "2026-12-04 17:46:30"
   },
   "rockmall_amit2": {
     "stock": "售完",
@@ -93,7 +93,7 @@
     "price": "",
     "note": "",
     "valid": true,
-    "checked_at": "2026-12-04 02:22:03"
+    "checked_at": "2026-12-04 17:46:31"
   },
   "eslite_paranoid": {
     "stock": "状态待确认",
